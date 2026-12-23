@@ -4,6 +4,8 @@ A small SwiftUI and AppKit library with a dark palette, a few styled components,
 
 Started Tue 13 Oct 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![The library's own components drawn off screen, in the standard and the glow look: tabs, a card, section titles, a chip in each tone and the four button weights.](docs/components.png)
+
 ## Requirements
 
 - macOS 14 or later

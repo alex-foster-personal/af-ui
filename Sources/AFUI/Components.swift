@@ -48,7 +48,7 @@ extension View {
 
 // ----------------------------------------------------------------- buttons
 
-/// The three button weights. One primary per screen: it is the thing the screen is for.
+/// The button weights. One primary per screen: it is the thing the screen is for.
 public struct AFButtonStyle: ButtonStyle {
     public enum Kind { case primary, secondary, quiet }
     let kind: Kind
