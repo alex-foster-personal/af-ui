@@ -109,7 +109,7 @@ public struct AFUpgradeBox: View {
     let onSend: (String) -> Void
     let onCancel: () -> Void
     let theme: AFTheme
-    @State private var text = ""
+    @ViewState private var text = ""
     @FocusState private var focused: Bool
 
     public init(app: String, theme: AFTheme = .standard,

@@ -173,7 +173,7 @@ public struct AFIconButton: View {
 /// primary action.
 struct AFIconButtonStyle: ButtonStyle {
     @Environment(\.isEnabled) private var enabled
-    @State private var hovering = false
+    @ViewState private var hovering = false
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label

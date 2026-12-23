@@ -10,6 +10,7 @@ Started Tue 13 Oct 2026 as a private tool. This public copy was cleaned up and p
 
 - macOS 14 or later
 - Swift 5.9 or later (Xcode or the Command Line Tools)
+- For `@State` in your own views with the macOS 27 SDK: full Xcode. The Command Line Tools lack the plugin that macro needs. Without Xcode, declare `typealias ViewState = SwiftUI.State` and write `@ViewState`, as this package does.
 - For the agent hand-off only: a terminal app that runs `.command` files, and a coding agent's command line program
 
 ## Install
