@@ -1,0 +1,7 @@
+{
+  "terminalApp": "/System/Applications/Utilities/Terminal.app",
+  "agents": [
+    { "id": "claude", "label": "Claude Code", "command": ["claude", "{{PROMPT}}"] },
+    { "id": "example-agent", "label": "Example Agent", "command": ["example-agent", "--prompt", "{{PROMPT}}"] }
+  ]
+}
